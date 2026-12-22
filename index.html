@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ebook Binder</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M5 6h9a3 3 0 0 1 3 3v17a2 2 0 0 0-2-2H5zM27 6h-9a3 3 0 0 0-3 3v17a2 2 0 0 1 2-2h10z' fill='%23704a2c'/></svg>" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Ebook&nbsp;Binder</div>
+    <nav class="steps" id="steps">
+      <button data-tab="content">1 · Content</button>
+      <button data-tab="chapters">2 · Chapters</button>
+      <button data-tab="images">3 · Images</button>
+      <button data-tab="layout">4 · Typeset</button>
+      <button data-tab="print">5 · Print &amp; export</button>
+    </nav>
+    <div class="book-title" id="bookTitle"></div>
+    <div class="top-actions">
+      <label class="btn">Open EPUB…<input type="file" id="fileInput" accept=".epub,application/epub+zip" hidden /></label>
+      <details class="menu">
+        <summary class="btn ghost" title="Project">⋯</summary>
+        <div class="menu-body">
+          <button id="exportProject">Save project file (.json)</button>
+          <label>Load project file…<input type="file" id="importProject" accept=".json" hidden /></label>
+          <button id="resetProject">Reset all edits for this book</button>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main id="view"></main>
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
